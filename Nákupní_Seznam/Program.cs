@@ -39,23 +39,24 @@ namespace Nákupní_Seznam
         const int ROZPOCET = 300;
 
 
-    }
+        }
     public class Polozka
-    {
-        public string Nazev { get; set; }
-        public double Cena { get; set; }
-        public int Pocet { get; set; }
+        {
+            public string Nazev { get; set; }
+            public double Cena { get; set; }
+            public int Pocet { get; set; }
 
         public Polozka(string nazev, double cena, int pocet)
-        {
-            Nazev = nazev;
-            Cena = cena;
-            Pocet = pocet;
+            {
+                Nazev = nazev;
+                Cena = cena;
+                Pocet = pocet;
 
-        }
-        public double Celkem()
-        {
-            return Cena * Pocet;
+            }
+            public double Celkem()
+            {
+                return Cena * Pocet;
+            }
         }
     }
 }
