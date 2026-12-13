@@ -59,4 +59,3 @@ namespace Nákupní_Seznam
             }
         }
     }
-}
